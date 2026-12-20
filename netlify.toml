@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static PWA with no build step: Netlify publishes the money-app/ folder as-is.
+[build]
+  publish = "money-app"
